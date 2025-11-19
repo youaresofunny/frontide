@@ -1,0 +1,31 @@
+[package]
+name = "frontide_render"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+bevy_app = "0.14"
+bevy_ecs = "0.14"
+bevy_transform = "0.14"
+bevy_hierarchy = "0.14"
+bevy_math = "0.14"
+bevy_time = "0.14"
+bevy_utils = "0.14"
+smallvec = "1.11"
+hashbrown = "0.14"
+thiserror = "1"
+bevy_egui = { version = "0.24", optional = true }
+
+frontide_sim_bridge = { path = "../sim_bridge" }
+frontide_net_proto = { path = "../net_proto" }
+
+[features]
+default = []
+debug_overlay = ["bevy_egui"]
+tracing = []
+
+[dev-dependencies]
+bevy_app = "0.14"
+bevy_ecs = "0.14"
+frontide_sim_bridge = { path = "../sim_bridge" }
+bincode = "1"

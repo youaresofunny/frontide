@@ -1,0 +1,19 @@
+(
+    width: 5,
+    height: 3,
+    passability: [
+        3, 3, 3, 3, 3,
+        3, 3, 3, 3, 3,
+        3, 3, 3, 3, 3,
+    ],
+    path_costs: [
+        0.0, 0.0, 0.0, 0.0, 0.0,
+        25.0, 25.0, 25.0, 25.0, 25.0,
+        0.0, 0.0, 0.0, 0.0, 0.0,
+    ],
+    start: (x: 0, y: 1),
+    goal: (x: 4, y: 1),
+    footprint: small,
+    expected_cost: Some(85),
+    expected_hash: 0xeafb84f130d4ebdd,
+)

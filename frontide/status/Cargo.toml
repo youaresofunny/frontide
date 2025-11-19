@@ -1,0 +1,17 @@
+[package]
+name = "frontide_status"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+bevy_app = "0.14"
+bevy_ecs = "0.14"
+frontide_core = { path = "../core" }
+frontide_stats = { path = "../stats" }
+blake3 = "1.5"
+anyhow = "1.0"
+ron = "0.8"
+serde = { version = "1.0", features = ["derive"] }
+serde_yaml = "0.9"
+smallvec = { version = "1.13", features = ["serde"] }

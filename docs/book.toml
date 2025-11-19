@@ -1,0 +1,13 @@
+[book]
+title = "FRONTIDE Developer Guide"
+authors = ["FRONTIDE Team"]
+language = "en"
+multilingual = false
+src = "src"
+
+[build]
+build-dir = "book"
+
+[output.html]
+site-url = "/"
+default-theme = "light"

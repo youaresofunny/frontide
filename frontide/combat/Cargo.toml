@@ -1,0 +1,23 @@
+[package]
+name = "frontide_combat"
+version = "0.1.0"
+edition = "2021"
+description = "Deterministic combat primitives for FRONTIDE"
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+bevy_app = "0.14"
+bevy_ecs = "0.14"
+bevy_utils = "0.14"
+frontide_core = { path = "../core" }
+log = "0.4"
+serde = { version = "1", features = ["derive"], optional = true }
+
+[features]
+default = []
+serde = ["dep:serde"]
+
+[dev-dependencies]
+bevy_app = "0.14"
+bevy_ecs = "0.14"
+frontide_core = { path = "../core" }

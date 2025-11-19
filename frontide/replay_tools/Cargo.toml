@@ -1,0 +1,17 @@
+[package]
+name = "frontide_replay_tools"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+anyhow = "1.0"
+clap = { version = "4.5", features = ["derive"] }
+frontide_core = { path = "../core" }
+frontide_replay = { path = "../replay" }
+frontide_snapshot = { path = "../snapshot" }
+tempfile = "3.10"
+
+[[bin]]
+name = "frontide-replay"
+path = "src/main.rs"

@@ -1,0 +1,14 @@
+[package]
+name = "frontide_net_client"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+bevy = { version = "0.14", default-features = false }
+frontide_core = { path = "../core" }
+frontide_orders = { path = "../orders" }
+frontide_net_proto = { path = "../net_proto" }
+frontide_net_runtime = { path = "../net_runtime" }
+frontide_sim_bridge = { path = "../sim_bridge" }
+frontide_ui = { path = "../ui" }
+frontide_replay = { path = "../replay" }

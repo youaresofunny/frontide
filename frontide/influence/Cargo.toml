@@ -1,0 +1,11 @@
+[package]
+name = "frontide_influence"
+version = "0.1.0"
+edition = "2021"
+description = "Deterministic influence grids and emitters for the FRONTIDE engine."
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+bevy_math = "0.14"
+frontide_core = { path = "../core" }
+blake3 = "1"

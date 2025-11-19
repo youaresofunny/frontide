@@ -1,0 +1,27 @@
+(
+    width: 8,
+    height: 8,
+    combine: Max,
+    emitters: [
+        (
+            origin: (x: 1, y: 6),
+            radius: 3,
+            strength: 2.0,
+            falloff: Constant,
+        ),
+        (
+            origin: (x: 6, y: 2),
+            radius: 4,
+            strength: 1.25,
+            falloff: Linear,
+        ),
+        (
+            origin: (x: 3, y: 3),
+            radius: 2,
+            strength: 0.5,
+            falloff: Constant,
+        ),
+    ],
+    ticks: 500,
+    expected_hash: 0x28097230b5965c93,
+)

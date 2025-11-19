@@ -1,0 +1,21 @@
+[package]
+name = "frontide_examples_moba"
+version = "0.1.0"
+edition = "2021"
+publish = false
+default-run = "frontide_examples_moba"
+
+[dependencies]
+bevy = { version = "0.14", default-features = false, features = [
+  "bevy_asset",
+  "bevy_winit",
+  "x11",
+  "bevy_sprite",
+  "bevy_ui",
+  "bevy_text"
+] }
+frontide_core = { path = "../../core" }
+frontide_orders = { path = "../../orders" }
+frontide_render = { path = "../../render" }
+serde = { version = "1.0", features = ["derive"] }
+smallvec = "1"

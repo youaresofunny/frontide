@@ -1,0 +1,26 @@
+(
+    width: 4,
+    height: 4,
+    combine: Sum(
+        clamp_min: Some(0.0),
+        clamp_max: Some(1.0),
+    ),
+    emitters: [
+        (
+            origin: (x: 1, y: 1),
+            radius: 1,
+            strength: 1.0,
+            falloff: Constant,
+        ),
+        (
+            origin: (x: 2, y: 2),
+            radius: 2,
+            strength: 0.5,
+            falloff: Linear,
+        ),
+    ],
+    decay: Some(Linear(step: 0.05)),
+    diffusion: Some((rate: 0.25)),
+    ticks: 6,
+    expected_hash: 0xedb1500063ec5af9,
+)

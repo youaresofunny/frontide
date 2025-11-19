@@ -1,0 +1,11 @@
+[package]
+name = "frontide_net_authority"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+thiserror = "1"
+tracing = "0.1"
+frontide_net_proto = { path = "../net_proto" }
+frontide_net_server = { path = "../net_server" }
+frontide_sim_bridge = { path = "../sim_bridge" }

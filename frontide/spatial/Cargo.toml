@@ -1,0 +1,15 @@
+[package]
+name = "frontide_spatial"
+version = "0.1.0"
+edition = "2021"
+description = "Deterministic spatial queries for the FRONTIDE engine."
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+bevy_app = "0.14"
+bevy_ecs = "0.14"
+bevy_math = "0.14"
+bevy_utils = "0.14"
+frontide_core = { path = "../core" }
+frontide_replay = { path = "../replay" }
+smallvec = "1.13"

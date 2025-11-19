@@ -1,0 +1,11 @@
+[package]
+name = "frontide_net_runtime"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+frontide_net_core = { path = "../net_core" }
+frontide_net_proto = { path = "../net_proto" }
+frontide_replay = { path = "../replay" }
+frontide_core = { path = "../core" }
+thiserror = "1"

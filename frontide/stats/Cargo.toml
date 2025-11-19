@@ -1,0 +1,22 @@
+[package]
+name = "frontide_stats"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+bevy_app = "0.14"
+bevy_ecs = "0.14"
+frontide_core = { path = "../core" }
+anyhow = "1.0"
+serde = { version = "1.0", features = ["derive"] }
+ron = "0.8"
+serde_yaml = "0.9"
+smallvec = { version = "1.13", features = ["serde"] }
+
+[dev-dependencies]
+criterion = "0.5"
+
+[[bench]]
+name = "recompute"
+harness = false

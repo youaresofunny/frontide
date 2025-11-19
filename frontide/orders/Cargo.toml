@@ -1,0 +1,12 @@
+[package]
+name = "frontide_orders"
+version = "0.1.0"
+edition = "2021"
+description = "Deterministic command buffering for FRONTIDE lockstep RTS framework"
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+bevy_ecs = "0.14"
+serde = { version = "1", features = ["derive"] }
+bincode = "1"
+frontide_core = { path = "../core" }

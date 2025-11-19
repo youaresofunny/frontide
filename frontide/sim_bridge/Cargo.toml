@@ -1,0 +1,11 @@
+[package]
+name = "frontide_sim_bridge"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+frontide_net_proto = { path = "../net_proto" }
+thiserror = "1"
+frontide_snapshot = { path = "../snapshot" }
+frontide_core = { path = "../core" }
+bevy_ecs = { version = "0.14", default-features = false }

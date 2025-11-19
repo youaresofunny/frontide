@@ -1,0 +1,36 @@
+(
+    width: 5,
+    height: 5,
+    player_count: 1,
+    weights: [
+        0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0,
+    ],
+    heights: [
+        0, 0, 1, 3, 5,
+        0, 0, 1, 3, 5,
+        0, 0, 1, 3, 5,
+        1, 1, 2, 4, 6,
+        2, 2, 3, 5, 7,
+    ],
+    sensors: [
+        (
+            owner: 0,
+            radius: 4,
+            max_weight: 0,
+            height_tolerance: 1,
+            origin: (x: 0, y: 2),
+        ),
+    ],
+    config: Some((
+        ray_max_len: Some(32),
+        elev_adv_threshold: Some(1.0),
+        memory_ttl_ticks: Some(6),
+    )),
+    ticks: 1,
+    player: 0,
+    expected_hash: 0xae3999f2d0797aee,
+)

@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TerrainMod",
+  "description": "Author-time description of a terrain modifier that will be instantiated in the FRONTIDE terrain runtime.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "kind", "priority"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Stable identifier for the modifier. Loader hashes this string to the engine-side TerrainModId."
+    },
+    "priority": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 65535,
+      "description": "Deterministic ordering bucket. Lower values are applied first when folding cell effects."
+    },
+    "duration_ticks": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Optional lifetime in fixed simulation ticks. Absent/null keeps the modifier active until removed."
+    },
+    "kind": {
+      "description": "Payload describing how the modifier affects the runtime cell.",
+      "type": "object",
+      "minProperties": 1,
+      "maxProperties": 1,
+      "additionalProperties": false,
+      "properties": {
+        "MoveSpeedMul": {
+          "type": "number",
+          "description": "Multiplicative factor applied to move_speed (0.0 – 1.0 typical). Values < 0 are clamped to 0."
+        },
+        "PathCostAdd": {
+          "type": "number",
+          "description": "Additive cost applied to pathfinding heuristics when the optional cost hook is enabled."
+        },
+        "DamagePerTick": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["amount", "damage_type"],
+          "properties": {
+            "amount": {
+              "type": "number",
+              "description": "Positive fixed-point amount applied each tick."
+            },
+            "damage_type": {
+              "type": "string",
+              "enum": ["Kinetic", "Energy", "True"],
+              "description": "DamageType used when inflicting periodic damage."
+            }
+          }
+        },
+        "StatusApply": {
+          "type": "string",
+          "description": "StatusId applied while the unit occupies the cell (e.g. slow_status)."
+        }
+      }
+    },
+    "tags": {
+      "type": "array",
+      "description": "Optional authoring tags for editor queries/filters.",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

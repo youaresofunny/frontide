@@ -1,0 +1,12 @@
+[package]
+name = "frontide_replay"
+version = "0.1.0"
+edition = "2021"
+description = "Snapshot hashing utilities for FRONTIDE deterministic replays."
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+bevy_ecs = "0.14"
+blake3 = "1"
+frontide_core = { path = "../core" }
+thiserror = "1.0"

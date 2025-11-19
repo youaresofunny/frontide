@@ -1,0 +1,17 @@
+[package]
+name = "frontide_ui"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+bevy = { version = "0.14", default-features = false, features = [
+  "bevy_asset",
+  "bevy_winit",
+  "bevy_ui",
+  "bevy_text",
+  "bevy_sprite"
+] }
+frontide_core = { path = "../core" }
+frontide_fow = { path = "../fow" }
+frontide_orders = { path = "../orders" }

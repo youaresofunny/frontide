@@ -1,0 +1,14 @@
+[package]
+name = "frontide_tech"
+version = "0.1.0"
+edition = "2021"
+description = "Deterministic tech graph and research queue for the FRONTIDE RTS framework"
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+anyhow = "1"
+blake3 = "1"
+serde = { version = "1", features = ["derive"] }
+frontide_core = { path = "../core" }
+ron = "0.8"
+serde_yaml = "0.9"

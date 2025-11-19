@@ -1,0 +1,40 @@
+(
+    graph: (
+        version: 1,
+        nodes: [
+            (
+                id: "root",
+                research_time: 2,
+                prerequisites: [],
+                grants: ["root-tag"],
+                costs: [],
+            ),
+            (
+                id: "mid",
+                research_time: 3,
+                prerequisites: ["root"],
+                grants: ["mid-tag"],
+                costs: [],
+            ),
+            (
+                id: "top",
+                research_time: 4,
+                prerequisites: ["mid"],
+                grants: ["top-tag"],
+                costs: [],
+            ),
+        ],
+    ),
+    initial_unlocks: ["root"],
+    actions: [
+        Enqueue(player: 0, tech: "mid"),
+        Advance(ticks: 3),
+        Enqueue(player: 0, tech: "top"),
+        Advance(ticks: 5),
+    ],
+    expected_completions: [
+        "P0:mid@2",
+        "P0:top@6",
+    ],
+    expected_hash: 0x81eb7e9892550065,
+)

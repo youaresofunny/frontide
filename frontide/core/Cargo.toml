@@ -1,0 +1,18 @@
+[package]
+name = "frontide_core"
+version = "0.1.0"
+edition = "2021"
+description = "Deterministic RTS framework primitives for FRONTIDE"
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+bevy_app = "0.14"
+bevy_ecs = "0.14"
+bevy_time = "0.14"
+bevy_utils = "0.14"
+fixed = { version = "1", features = ["serde"] }
+serde = { version = "1", features = ["derive"] }
+bincode = "1.3"
+
+[features]
+default = []

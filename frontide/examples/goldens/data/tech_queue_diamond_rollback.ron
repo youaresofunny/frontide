@@ -1,0 +1,50 @@
+(
+    graph: (
+        version: 1,
+        nodes: [
+            (
+                id: "root",
+                research_time: 1,
+                prerequisites: [],
+                grants: ["root-tag"],
+                costs: [],
+            ),
+            (
+                id: "left",
+                research_time: 2,
+                prerequisites: ["root"],
+                grants: ["left-tag"],
+                costs: [],
+            ),
+            (
+                id: "right",
+                research_time: 2,
+                prerequisites: ["root"],
+                grants: ["right-tag"],
+                costs: [],
+            ),
+            (
+                id: "ultimate",
+                research_time: 3,
+                prerequisites: ["left", "right"],
+                grants: ["ultimate-tag"],
+                costs: [],
+            ),
+        ],
+    ),
+    initial_unlocks: ["root"],
+    actions: [
+        Enqueue(player: 0, tech: "left"),
+        Enqueue(player: 0, tech: "right"),
+        Advance(ticks: 2),
+        Advance(ticks: 2),
+        Enqueue(player: 0, tech: "ultimate"),
+        Advance(ticks: 4),
+    ],
+    expected_completions: [
+        "P0:left@1",
+        "P0:right@3",
+        "P0:ultimate@6",
+    ],
+    expected_hash: 0xae448f857fd6b469,
+)

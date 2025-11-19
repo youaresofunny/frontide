@@ -1,0 +1,15 @@
+[package]
+name = "frontide_net_server"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+thiserror = "1"
+frontide_net_proto = { path = "../net_proto" }
+frontide_net_core = { path = "../net_core" }
+frontide_sim_bridge = { path = "../sim_bridge" }
+xxhash-rust = { version = "0.8", default-features = false, features = ["xxh3"] }
+tracing = "0.1"
+
+[dev-dependencies]
+frontide_net_runtime = { path = "../net_runtime" }

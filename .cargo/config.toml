@@ -1,0 +1,5 @@
+[env]
+CARGO_INCREMENTAL = { value = "0", force = false }
+RUSTFLAGS = { value = "-D warnings", force = false }
+CARGO_TERM_COLOR = { value = "always", force = false }
+CARGO_UNSTABLE_EDITION2024 = { value = "1", force = false }

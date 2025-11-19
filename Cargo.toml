@@ -1,0 +1,42 @@
+[workspace]
+resolver = "2"
+members = [
+  "frontide/core",
+  "frontide/combat",
+  "frontide/state",
+  "frontide/stats",
+  "frontide/status",
+  "frontide/influence",
+  "frontide/path",
+  "frontide/spatial",
+  "frontide/terrain",
+  "frontide/collision",
+  "frontide/orders",
+  "frontide/fow",
+  "frontide/snapshot",
+  "frontide/replay_tools",
+  "frontide/inspector",
+  "frontide/tech",
+  "frontide/ui",
+  "frontide/replay",
+  "frontide/examples/minimal",
+  "frontide/examples/goldens",
+  "frontide/examples/hook_demo",
+  "frontide/examples/moba",
+  "frontide/examples/tower_defense",
+  "frontide/examples/runner",
+  "frontide/io",
+  "frontide/net_proto",
+  "frontide/net_core",
+  "frontide/net_runtime",
+  "frontide/render",
+  "frontide/net_server",
+  "frontide/net_tools",
+  "frontide/sim_bridge",
+  "frontide/net_client",
+  "frontide/net_authority",
+]
+
+# Default members run the example app for now
+[workspace.metadata]
+description = "FRONTIDE workspace: deterministic RTS framework examples"

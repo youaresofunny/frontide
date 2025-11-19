@@ -1,0 +1,13 @@
+[package]
+name = "frontide_io"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+crc32fast = "1"
+thiserror = "1"
+frontide_core = { path = "../core" }
+anyhow = "1"
+
+[dev-dependencies]
+blake3 = "1"
